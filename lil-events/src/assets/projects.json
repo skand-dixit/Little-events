@@ -1,0 +1,32 @@
+[
+    {
+        "image": "https://pin.it/7ik8vQQTn",
+        "name": "Corporate Gala",
+        "location": "New York, NY"
+    },
+    {
+        "image": "https://via.placeholder.com/150",
+        "name": "Beach Wedding",
+        "location": "Malibu, CA"
+    },
+    {
+        "image": "https://via.placeholder.com/150",
+        "name": "Tech Conference",
+        "location": "San Francisco, CA"
+    },
+    {
+        "image": "https://via.placeholder.com/150",
+        "name": "Charity Ball",
+        "location": "Chicago, IL"
+    },
+    {
+        "image": "https://via.placeholder.com/150",
+        "name": "Charity Ball",
+        "location": "Chicago, IL"
+    },
+    {
+        "image": "https://via.placeholder.com/150",
+        "name": "Charity Ball",
+        "location": "Chicago, IL"
+    }
+]

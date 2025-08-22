@@ -1,0 +1,515 @@
+:root {
+  --background: #ffffff;
+  --text: #333333;
+  --transition: #F0F0F0;
+  --active: #FFD700;
+  --headfoot: #FF0000;
+  --accent: #FF8C00;
+  --heading: #000000;
+}
+.parallax {
+  background-attachment: fixed;
+  background-size: cover;
+}
+body {
+  margin: 0;
+  font-family: "Sour Gummy", sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  text-align: center;
+}
+h1{
+  color: var(--heading);
+  display: inline-block;
+  position: relative;
+  margin-bottom: 15px;
+  font-size: 30px;
+  text-align: center;
+}
+h1::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #000;
+  bottom: -5px;
+  border: 1px solid #ddd;
+  border-radius: 10000px;
+}
+h1::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 2px;
+  background-color: #000;
+  bottom: -10px;
+  border: 1px solid #ddd;
+  border-radius: 10000px;
+}
+h2{
+  color: var(--heading);
+  margin-bottom: 15px;
+  display: inline-block;
+  position: relative;
+  font-size: 24px;
+  text-align: center;
+}
+h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #000;
+  bottom: -5px;
+  border: 1px solid #ddd;
+  border-radius: 10000px;
+}
+h2::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 2px;
+  background-color: #000;
+  bottom: -10px;
+  border: 1px solid #ddd;
+  border-radius: 10000px;
+}
+p{
+  font-size: 1rem;
+  color: var(--text);
+}
+.header {
+  background-color: var(--headfoot);
+  padding: 10px;
+}
+.name {
+  font-family: "Mr Dafoe", cursive;
+  font-size: 40px;
+  transform: scaleX(1.5);
+  display: inline-block;
+  margin: 5px;
+  margin-bottom: 10px;
+  color: #000000;
+}
+nav {
+  display: flex;
+  justify-content: space-evenly;
+}
+.nav-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--accent);
+  transition: transform 0.3s, color 0.3s;
+}
+.nav-link span {
+  margin-left: 8px;
+}
+.nav-link:hover {
+  transform: scale(1.2);
+  color: var(--active);
+}
+.nav-link.active {
+  transform: scale(1.1);
+  color: var(--active);
+}
+.footer {
+  background-color: var(--headfoot);
+  padding: 3px;
+  text-align: center;
+  position: relative;
+  bottom: 0;
+}
+/* -----------------------Home---------------------- */
+.home{
+  animation: fadeIn 1s ease-out;
+  max-width: 80%;
+  margin: auto;
+  padding: 20px;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+.welcome-section {
+  padding: 20px;
+}
+
+/* Introduction section styling */
+.introduction {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px auto;
+}
+
+.introduction p {
+  line-height: 1.6;
+}
+
+.read-more-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: var(--headfoot);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.read-more-button:hover {
+  background-color: #e63252;
+}
+
+/* Instagram section styling */
+.instagram-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.instagram-posts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.instagram-post {
+  width: 250px;
+  text-align: center;
+}
+
+.instagram-post img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.instagram-post p {
+  font-size: 0.9rem;
+  color: #333;
+  margin-top: 8px;
+}
+.carousel {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+.carousel-slide {
+  min-width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+.carousel img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-height: 60vh;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------------Service -------------------*/
+.services-container{
+  animation: fadeIn 1s ease-out;
+  max-width: 80%;
+  margin: auto;
+  padding: 20px;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+.services {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px; 
+}
+.service {
+  text-align: center;
+  width: 300px; /* Increased width */
+  /* height: 350px; */
+  padding: 20px; /* Increased padding */
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #d6d6d6;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+.service img {
+  width: 250px; /* Set fixed width */
+  height: 250px; 
+  border-radius: 50%; 
+  margin-bottom: 10px;
+  object-fit: cover; /* Ensures the image covers the space without distortion */
+  transition: transform 0.3s ease;
+}
+
+.service img:hover {
+  transform: scale(1.05);
+}
+.service-name {
+  font-size: 1.3rem; /* Increased font size */
+  color: #333;
+  margin: 8px 0;
+  font-weight: bold;
+}
+.service-role {
+  font-size: 1rem; /* Increased font size */
+  color: #777;
+}
+
+/* ---------------------- OUR WORK ----------------- */
+.ourwork {
+  animation: fadeIn 1s ease-out;
+  max-width: 80%;
+  margin: auto;
+  padding: 20px;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+.works {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px; 
+}
+.work {
+  text-align: center;
+  width: 300px; /* Increased width */
+  /* height: 350px; */
+  padding: 20px; /* Increased padding */
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #d6d6d6;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.work:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+.work img {
+  width: 250px; /* Set fixed width */
+  height: 250px; 
+  border-radius: 50%; 
+  margin-bottom: 10px;
+  object-fit: cover; /* Ensures the image covers the space without distortion */
+  transition: transform 0.3s ease;
+}
+
+.work img:hover {
+  transform: scale(1.05);
+}
+.work-name {
+  font-size: 1.3rem; /* Increased font size */
+  color: #333;
+  margin: 8px 0;
+  font-weight: bold;
+}
+.work-role {
+  font-size: 1rem; /* Increased font size */
+  color: #777;
+}
+
+/* -------------------------About----------------------  */
+.about {
+  animation: fadeIn 1s ease-out;
+  max-width: 80%;
+  margin: auto;
+  padding: 20px;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+.team {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+
+.team-member {
+  text-align: center;
+  width: 300px; /* Increased width */
+  height: 350px;
+  padding: 20px; /* Increased padding */
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.team-member img {
+  width: 250px; /* Set fixed width */
+  height: 250px; /* Set fixed height to match width */
+  border-radius: 50%; 
+  margin-bottom: 15px;
+  object-fit: cover; /* Ensures the image covers the space without distortion */
+  transition: transform 0.3s ease;
+}
+
+.team-member img:hover {
+  transform: scale(1.05);
+}
+
+.team-member-name {
+  font-size: 1.3rem; /* Increased font size */
+  color: #333;
+  margin: 8px 0;
+  font-weight: bold;
+}
+.team-member-role {
+  font-size: 1rem; /* Increased font size */
+  color: #777;
+}
+
+/*--------------------------- Contact-------------------------------  */
+.contact-container {
+  animation: fadeIn 1s ease-out;
+  max-width: 80%;
+  margin: auto;
+  padding: 20px;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+.address {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.contact-details {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+.contact-details p, .address p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.contact-details p svg, .address p svg {
+  margin-bottom: 5px;
+  color: var(--headfoot);
+  font-size: 2rem;
+}
+.contact-container .contact-details a svg, .contact-container .address a svg {
+  transition: transform 0.3s ease;
+}
+.contact-container .contact-details a:hover svg, .contact-container .address a:hover svg {
+  transform: scale(1.5);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+.contact-form label {
+  text-align: start;
+}
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: none;
+  border-color: #000000;
+}
+.contact-form textarea {
+  resize: vertical;
+  height: 120px;
+}
+.contact-form button {
+  padding: 10px 20px;
+  background-color: #4a90e2;
+  color: var(--text);
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.contact-form button:hover {
+  background-color: #357abd;
+}
+@media (max-width: 600px) {
+  .nav-link {
+    justify-content: center;
+  }
+  .nav-link span {
+    display: none;
+  }
+  .nav-link svg {
+    margin-right: 0;
+  }
+  .footer {
+    position: relative;
+    padding: 8px;
+  }
+  .carousel img{
+    height: 20vh;
+  }
+  .contact-container {
+    max-width: 100%;
+    padding: 15px;
+  }
+  .contact-form input, .contact-form textarea, .contact-form button {
+    font-size: 0.9rem;
+  }
+  .team {
+    flex-direction: column; /* Stack items in a column */
+    align-items: center; /* Center align the items */
+  }
+
+  .team-member {
+    width: 80%; /* Full width for smaller screens */
+    height: 80%;
+    padding: 15px; /* Adjust padding for smaller screens */
+  }
+
+  .team-member-name {
+    font-size: 1.2rem; /* Slightly smaller font size */
+  }
+
+  .team-member-role {
+    font-size: 0.9rem;
+  }
+  .project {
+    width: 100%; /* Full-width for smaller screens */
+  }
+}
